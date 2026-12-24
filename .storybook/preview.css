@@ -1,0 +1,19 @@
+/* Ensure Storybook canvas and MDX docs respect Kieera's light/dark CSS tokens */
+html,
+body,
+.sb-show-main {
+  background-color: rgb(var(--kieera-surface));
+  color: rgb(var(--kieera-fg));
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+html.dark .sbdocs-wrapper,
+html[data-theme='dark'] .sbdocs-wrapper {
+  background-color: rgb(var(--kieera-surface));
+  color: rgb(var(--kieera-fg));
+}
+
+html.dark .sbdocs .sbdocs-content,
+html[data-theme='dark'] .sbdocs .sbdocs-content {
+  color: rgb(var(--kieera-fg));
+}

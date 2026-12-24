@@ -21,9 +21,9 @@
     "**/*.css"
   ],
   "scripts": {
-    "dev": "storybook dev -p 6006",
+    "dev": "storybook dev -p 6006 --disable-telemetry",
     "build": "vite build",
-    "build:storybook": "storybook build",
+    "build:storybook": "storybook build --disable-telemetry",
     "typecheck": "tsc --noEmit",
     "lint": "eslint \"src/**/*.{ts,tsx}\"",
     "lint:fix": "eslint \"src/**/*.{ts,tsx}\" --fix",

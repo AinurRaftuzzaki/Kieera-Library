@@ -1,0 +1,108 @@
+import { Meta } from '@storybook/blocks';
+
+<Meta title="Getting Started" />
+
+# Kieera Library
+
+**Kieera Library** is an accessible, dark-mode-ready React 18 + TypeScript UI component library built with Tailwind CSS and CSS-variable design tokens.
+
+---
+
+## Key Features
+
+- **17+ Accessible Components**: Built with semantic HTML, WAI-ARIA attributes, keyboard navigation, and visible focus rings.
+- **CSS Variable Design Tokens**: Scales (`50–900`) for `primary`, `secondary`, `success`, `warning`, `danger`, and `neutral`, plus spacing, radius, shadow, and typography tokens.
+- **Built-in Dark Mode**: Powered by `ThemeProvider` (`light`, `dark`, and `system` modes) with `localStorage` persistence.
+- **Tree-Shakeable & Typed**: Strict TypeScript with exported prop types and `forwardRef` on all DOM components.
+
+---
+
+## Installation
+
+```bash
+npm install kieera-library
+```
+
+Make sure `react` and `react-dom` (`^18.0.0`) are installed in your project.
+
+---
+
+## Setup
+
+### 1. Import Styles
+
+Import the compiled stylesheet once at the root of your application (e.g. `main.tsx` or `App.tsx`):
+
+```tsx
+import 'kieera-library/styles.css';
+```
+
+### 2. Wrap Your App with `ThemeProvider`
+
+```tsx
+import { ThemeProvider, Button, ToastProvider } from 'kieera-library';
+
+export function App() {
+  return (
+    <ThemeProvider defaultTheme="system">
+      <ToastProvider position="top-right">
+        <main className="p-6">
+          <Button variant="solid">Get Started</Button>
+        </main>
+      </ToastProvider>
+    </ThemeProvider>
+  );
+}
+```
+
+---
+
+## Theming & Customization
+
+Kieera Library stores every color and surface token as RGB triplets on `:root` and `[data-theme='dark']`:
+
+```css
+:root {
+  --kieera-color-primary-600: 79 70 229;
+  --kieera-surface: 255 255 255;
+  --kieera-fg: 15 23 42;
+}
+
+[data-theme='dark'] {
+  --kieera-surface: 15 23 42;
+  --kieera-fg: 248 250 252;
+}
+```
+
+To customize the brand palette, override the `--kieera-color-primary-*` variables in your own CSS file after importing `kieera-library/styles.css`.
+
+### Switching Themes Programmatically
+
+```tsx
+import { useTheme, Button } from 'kieera-library';
+
+function ThemeToggle() {
+  const { theme, resolvedTheme, setTheme, toggleTheme } = useTheme();
+
+  return (
+    <div className="flex items-center gap-2">
+      <span>Active: {resolvedTheme} ({theme})</span>
+      <Button variant="outline" size="sm" onClick={toggleTheme}>
+        Toggle Theme
+      </Button>
+      <Button variant="ghost" size="sm" onClick={() => setTheme('system')}>
+        Use System
+      </Button>
+    </div>
+  );
+}
+```
+
+---
+
+## Component Categories
+
+- **Form Controls**: `Button`, `Input`, `Textarea`, `Select`, `Checkbox`, `Radio` (`RadioGroup`), `Switch`
+- **Overlay & Feedback**: `Modal`, `Toast` (`ToastProvider`, `useToast`), `Tooltip`, `Spinner`, `Skeleton`
+- **Navigation & Disclosure**: `Tabs` (`TabList`, `Tab`, `TabPanel`), `Accordion` (`AccordionItem`, `AccordionTrigger`, `AccordionContent`)
+- **Data Display**: `Table`, `Badge`, `Avatar`
