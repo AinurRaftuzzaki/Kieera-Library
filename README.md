@@ -18,11 +18,14 @@ An accessible, dark-mode-ready React 18 + TypeScript UI component library powere
 
 ## Preview
 
-> Tambahkan screenshot atau GIF Storybook / komponen kamu di sini sebelum publish ke GitHub:
->
-> ```markdown
-> ![Kieera Library Preview](./docs/preview.gif)
-> ```
+### Getting Started & Dark Mode
+![Kieera Library Getting Started](./src/docs/Started.png)
+
+### Button Component
+![Kieera Library Button](./src/docs/Button.png)
+
+### Avatar Component
+![Kieera Library Avatar](./src/docs/Avatar.png)
 
 ---
 
