@@ -1,0 +1,166 @@
+/* ==========================================================================
+   Kieera Library Design Tokens
+   All color tokens use space-separated RGB channels to support Tailwind
+   alpha modifiers (e.g. bg-primary-500/50).
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* Color Scales: Primary (Indigo-Blue) */
+  --kieera-color-primary-50: 238 242 255;
+  --kieera-color-primary-100: 224 231 255;
+  --kieera-color-primary-200: 199 210 254;
+  --kieera-color-primary-300: 165 180 252;
+  --kieera-color-primary-400: 129 140 248;
+  --kieera-color-primary-500: 99 102 241;
+  --kieera-color-primary-600: 79 70 229;
+  --kieera-color-primary-700: 67 56 202;
+  --kieera-color-primary-800: 55 48 163;
+  --kieera-color-primary-900: 49 46 129;
+
+  /* Color Scales: Secondary (Teal) */
+  --kieera-color-secondary-50: 240 253 250;
+  --kieera-color-secondary-100: 204 251 241;
+  --kieera-color-secondary-200: 153 246 228;
+  --kieera-color-secondary-300: 94 234 212;
+  --kieera-color-secondary-400: 45 212 191;
+  --kieera-color-secondary-500: 20 184 166;
+  --kieera-color-secondary-600: 13 148 136;
+  --kieera-color-secondary-700: 15 118 110;
+  --kieera-color-secondary-800: 17 94 89;
+  --kieera-color-secondary-900: 19 78 74;
+
+  /* Color Scales: Success (Emerald) */
+  --kieera-color-success-50: 236 253 245;
+  --kieera-color-success-100: 209 250 229;
+  --kieera-color-success-200: 167 243 208;
+  --kieera-color-success-300: 110 231 183;
+  --kieera-color-success-400: 52 211 153;
+  --kieera-color-success-500: 16 185 129;
+  --kieera-color-success-600: 5 150 105;
+  --kieera-color-success-700: 4 120 87;
+  --kieera-color-success-800: 6 95 70;
+  --kieera-color-success-900: 6 78 59;
+
+  /* Color Scales: Warning (Amber) */
+  --kieera-color-warning-50: 255 251 235;
+  --kieera-color-warning-100: 254 243 199;
+  --kieera-color-warning-200: 253 230 138;
+  --kieera-color-warning-300: 252 211 77;
+  --kieera-color-warning-400: 251 191 36;
+  --kieera-color-warning-500: 245 158 11;
+  --kieera-color-warning-600: 217 119 6;
+  --kieera-color-warning-700: 180 83 9;
+  --kieera-color-warning-800: 146 64 14;
+  --kieera-color-warning-900: 120 53 15;
+
+  /* Color Scales: Danger (Rose/Red) */
+  --kieera-color-danger-50: 254 242 242;
+  --kieera-color-danger-100: 254 226 226;
+  --kieera-color-danger-200: 254 202 202;
+  --kieera-color-danger-300: 252 165 165;
+  --kieera-color-danger-400: 248 113 113;
+  --kieera-color-danger-500: 239 68 68;
+  --kieera-color-danger-600: 220 38 38;
+  --kieera-color-danger-700: 185 28 28;
+  --kieera-color-danger-800: 153 27 27;
+  --kieera-color-danger-900: 127 29 29;
+
+  /* Color Scales: Neutral (Slate) */
+  --kieera-color-neutral-50: 248 250 252;
+  --kieera-color-neutral-100: 241 245 249;
+  --kieera-color-neutral-200: 226 232 240;
+  --kieera-color-neutral-300: 203 213 225;
+  --kieera-color-neutral-400: 148 163 184;
+  --kieera-color-neutral-500: 100 116 139;
+  --kieera-color-neutral-600: 71 85 105;
+  --kieera-color-neutral-700: 51 65 85;
+  --kieera-color-neutral-800: 30 41 59;
+  --kieera-color-neutral-900: 15 23 42;
+
+  /* Semantic Tokens (Light Mode) */
+  --kieera-surface: 255 255 255;
+  --kieera-surface-subtle: 248 250 252;
+  --kieera-surface-muted: 241 245 249;
+  --kieera-surface-elevated: 255 255 255;
+
+  --kieera-fg: 15 23 42;
+  --kieera-fg-muted: 71 85 105;
+  --kieera-fg-subtle: 100 116 139;
+  --kieera-fg-inverse: 255 255 255;
+
+  --kieera-border: 226 232 240;
+  --kieera-border-strong: 203 213 225;
+  --kieera-ring: 79 70 229;
+
+  /* Spacing Tokens */
+  --kieera-space-xs: 0.25rem;
+  --kieera-space-sm: 0.5rem;
+  --kieera-space-md: 1rem;
+  --kieera-space-lg: 1.5rem;
+  --kieera-space-xl: 2rem;
+  --kieera-space-2xl: 3rem;
+
+  /* Border Radius Tokens */
+  --kieera-radius-none: 0px;
+  --kieera-radius-sm: 0.25rem;
+  --kieera-radius-md: 0.375rem;
+  --kieera-radius-lg: 0.5rem;
+  --kieera-radius-xl: 0.75rem;
+  --kieera-radius-full: 9999px;
+
+  /* Shadow Tokens */
+  --kieera-shadow-sm: 0 1px 2px 0 rgb(15 23 42 / 0.05);
+  --kieera-shadow-md: 0 4px 6px -1px rgb(15 23 42 / 0.1), 0 2px 4px -2px rgb(15 23 42 / 0.1);
+  --kieera-shadow-lg: 0 10px 15px -3px rgb(15 23 42 / 0.1), 0 4px 6px -4px rgb(15 23 42 / 0.1);
+  --kieera-shadow-xl: 0 20px 25px -5px rgb(15 23 42 / 0.1), 0 8px 10px -6px rgb(15 23 42 / 0.1);
+
+  /* Typography Tokens */
+  --kieera-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --kieera-font-mono:
+    'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --kieera-text-xs: 0.75rem;
+  --kieera-leading-xs: 1rem;
+  --kieera-text-sm: 0.875rem;
+  --kieera-leading-sm: 1.25rem;
+  --kieera-text-base: 1rem;
+  --kieera-leading-base: 1.5rem;
+  --kieera-text-lg: 1.125rem;
+  --kieera-leading-lg: 1.75rem;
+  --kieera-text-xl: 1.25rem;
+  --kieera-leading-xl: 1.75rem;
+  --kieera-text-2xl: 1.5rem;
+  --kieera-leading-2xl: 2rem;
+
+  --kieera-font-regular: 400;
+  --kieera-font-medium: 500;
+  --kieera-font-semibold: 600;
+  --kieera-font-bold: 700;
+}
+
+/* Dark Mode Overrides */
+[data-theme='dark'],
+.dark {
+  color-scheme: dark;
+
+  --kieera-surface: 15 23 42;
+  --kieera-surface-subtle: 30 41 59;
+  --kieera-surface-muted: 51 65 85;
+  --kieera-surface-elevated: 30 41 59;
+
+  --kieera-fg: 248 250 252;
+  --kieera-fg-muted: 203 213 225;
+  --kieera-fg-subtle: 148 163 184;
+  --kieera-fg-inverse: 15 23 42;
+
+  --kieera-border: 51 65 85;
+  --kieera-border-strong: 71 85 105;
+  --kieera-ring: 129 140 248;
+
+  --kieera-shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.35);
+  --kieera-shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.45), 0 2px 4px -2px rgb(0 0 0 / 0.35);
+  --kieera-shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.5), 0 4px 6px -4px rgb(0 0 0 / 0.4);
+  --kieera-shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.55), 0 8px 10px -6px rgb(0 0 0 / 0.45);
+}
